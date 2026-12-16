@@ -58,4 +58,5 @@ fr.addEventListener("load", function(){ ld.classList.add("done"); setTimeout(fun
 setTimeout(function(){ ld.classList.add("done"); }, 20000);
 fr.src = SITE + location.search;
 </script>
+<script>/* קישורים בין אתרי הרשת נפתחים בכרטיסייה חדשה */document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey)return;var u;try{u=new URL(a.href,location.href)}catch(x){return}if(u.host!==location.host&&/(^|\.)(maonmalchut\.com|gmalchut\.com|kal-gan\.online)$/.test(u.hostname)){e.preventDefault();window.open(u.href,"_blank","noopener")}},true);</script>
 </body></html>
